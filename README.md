@@ -157,7 +157,7 @@ http://localhost:4000
 
 ![Before Edit](screenshots/beforeedit.png)
 
-![Before Edit 2](screenshots/beforeedi2t.png)
+![Before Edit 2](screenshots/beforeedit2.png)
 
 ---
 
